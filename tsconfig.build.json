@@ -16,7 +16,8 @@
   },
   "include": [
     "src/index.ts",
-    "src/pluginManifest.ts"
+    "src/pluginManifest.ts",
+    "src/linebreedingMap.ts"
   ],
   "exclude": [
     "node_modules",
