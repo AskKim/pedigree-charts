@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0-alpha.4 (2026-12-29)
+
+- Sync package-lock.json against live @askkim/pedigree-host@0.1.0-alpha.4.
+
 ## 0.1.0-alpha.3 (2026-12-29)
 
 - Export `./descendantTree` subpath via `@askkim/pedigree-host`.
